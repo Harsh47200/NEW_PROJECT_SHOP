@@ -62,7 +62,7 @@
   }
 
   &__text {
-    font-size: 1rem;
+    font-size: 0.9rem;
     font-weight: 700;
     color: #f3f4f6;
 
@@ -71,16 +71,24 @@
       text-shadow: 0 0 8px rgba(250, 204, 21, 0.8);
     }
 
+    @media (min-width: 360px) {
+      font-size: 1rem;
+    }
+
     @media (min-width: 640px) {
       font-size: 1.125rem;
     }
   }
 
   &__copyright {
-    font-size: 0.85rem;
+    font-size: 0.78rem;
     color: #9ca3af;
     animation: slide-up 0.8s ease-out;
     animation-delay: 0.3s;
+
+    @media (min-width: 640px) {
+      font-size: 0.85rem;
+    }
   }
 
   /* Scroll to top button */

@@ -33,7 +33,7 @@ const HeroSection = () => {
       title: "Hydraulic Pump & Seal Repair",
       subtitle: "Precision hydraulic system solutions",
       description: ["Complete pump rebuilding, seal replacement, and system testing."],
-      image: "/images/Hydraulicpump.webp",
+      image: "/images/hydraulicpump.webp",
       bgColor: "from-green-500 to-teal-600",
     },
     {
